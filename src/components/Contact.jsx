@@ -53,7 +53,7 @@ const Contact = () => {
 
                 <form ref={form} onSubmit={sendEmail} className={styles.formDiv}>
                     <label htmlFor='name'>Name: <input id='name' type="text"/></label>
-                    <label htmlFor='email'>Email: <input id='email' type="text"/></label>
+                    <label htmlFor='email'>Email: <input id='email' type="text" required/></label>
                     <label className={styles.message} htmlFor='message'>Message: <textarea id='message'/></label>
 
                     <input type="submit" className={styles.submitButton} value="Send Email"/>
